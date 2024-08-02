@@ -1,0 +1,1 @@
+Apresenta-se a descrição do protocolo SIP (Protocolo de Iniciação de sessão), um protocolo simples baseado no HTTP, que vem ganhando grande importância  com o crescimento da tecnologia VoIP (Voz sobre IP).Discute-se também sua aplicação e porque ele vem ganhando espaço sobre outros protocolos de sinalização, através de uma comparação com H.323.
