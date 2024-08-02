@@ -1,8 +1,24 @@
-# Entapas do SIP
-O SIP foi desenvolvido pela IETF (Internet Engineering Task Force) na década de 90, e em 1996 era lançada a primeira versão do protocolo, chamado inicialmente de Session Invitation Protocol. Essa versão apenas estabelecia a sessão, outras funcionalidades, como controles para conferencias, foram introduzidas no SIP versão 2.0 que foi lançada em 1997.
+## Introdução e Primeira Versão (1996)
+O Protocolo de Iniciação de Sessão (SIP) foi desenvolvido pela Internet Engineering Task Force (IETF) na década de 1990. A primeira versão do protocolo, inicialmente chamada de Session Invitation Protocol, foi lançada em 1996. Nesta versão inicial, o SIP era focado exclusivamente no estabelecimento de sessões de comunicação.
 
-O SIP Versão 2.0, que agora significava Session Iniatition Protocol, na verdade foi uma mescla entre o SIPv1 e um outro protocolo, o SCIP(Simple Conference Invitation Protocol), que, como o SIP, era baseado em texto. Essa junção criou um protocolo que unia as vantagens dos seus predecessores, ele se comunicava tanto por TCP como por UDP e incorporava dois protocolos amplamente utilizados na Internet, o HTTP e o SMTP.
+## Evolução para SIP 2.0 (1997)
+Em 1997, foi lançada a versão 2.0 do SIP, que passou a significar Session Initiation Protocol. Esta versão foi uma combinação do SIPv1 e de outro protocolo chamado Simple Conference Invitation Protocol (SCIP). Ambos eram baseados em texto, e sua fusão resultou em um protocolo mais robusto, capaz de se comunicar através de TCP e UDP. Além disso, o SIPv2 incorporou elementos de dois protocolos amplamente utilizados na Internet: o HTTP (Hypertext Transfer Protocol) e o SMTP (Simple Mail Transfer Protocol).
 
-Em março de 2001, devido a crescente popularidade do SIP, a IETF decide dividir o grupo de desenvolvedores do SIP, e criar três grupos que teriam focos de pesquisa diferentes, o SIP, SIPPING e mais tarde o SIMPLE. O SIP era o grupo responsável pelas especificações fundamentais do protocolo e suas extensões. O SIPPING era responsável pelas aplicações que utilizavam o protocolo. E o SIMPLE se encarregava de padronizar a presença e Instant Messenger’s utilizando o SIP.
+## Estabelecimento como Padrão (1999)
+Em fevereiro de 1999, o SIP foi proposto como um padrão pela IETF e publicado como RFC 2543. Esta padronização foi um passo crucial para a adoção ampla do SIP em diversas aplicações de comunicação na Internet.
 
-Em fevereiro de 1999 o SIP foi proposto como um padrão, publicado como RFC 2543 e sua última versão, o SIPv2 foi proposto como padrão em 2002 e publicado como RFC 3261, substituindo a versão anterior.
+## Reestruturação e Expansão (2001)
+Devido à crescente popularidade do SIP, a IETF decidiu, em março de 2001, dividir o grupo de desenvolvedores em três grupos distintos com focos específicos:
+
+* SIP: Responsável pelas especificações fundamentais do protocolo e suas extensões.
+* SIPPING: Focado em aplicações que utilizam o protocolo SIP.
+* SIMPLE: Encarregado de padronizar a presença e os mensageiros instantâneos (Instant Messaging) utilizando o SIP.
+* Versão Atual e Publicação da RFC 3261 (2002)
+* A versão mais recente do SIP, conhecida como SIPv2, foi proposta como padrão em 2002 e publicada como RFC 3261. Esta versão substituiu a RFC 2543 e consolidou o SIP como um protocolo essencial para a comunicação multimídia na Internet.
+
+## Conclusão
+O desenvolvimento do SIP ao longo dos anos destaca sua evolução de um simples protocolo de convite para um robusto protocolo de iniciação de sessão. Com a sua estrutura flexível e a capacidade de integrar-se com outros protocolos da Internet, o SIP continua a ser uma peça chave na comunicação IP moderna.
+
+## Referências
+[RFC 3261: SIP: Session Initiation Protocol](https://www.rfc-editor.org/info/rfc3261)
+[Sessão de Iniciação de Protocolo - Wikipedia](https://en.wikipedia.org/wiki/Session_Initiation_Protocol)
